@@ -76,6 +76,6 @@ Congratulations! You have successfully installed H-Blog-Manager-Script. Explore 
 
 For more detailed information on customizing templates, refer to the [Template Creation Guidelines](https://github.com/HenenTheProgrammer/H-Blog-Manager-Script/wiki).
 
-If you encounter any issues or have questions, feel free to reach out on [GitHub Discussions](link-to-github-discussions) or contact Henen The Programmer via [contact details](https://github.com/HenenTheProgrammer/H-Blog-Manager-Script/README.md).
+If you encounter any issues or have questions, feel free to reach out on [GitHub Discussions](https://github.com/HenenTheProgrammer/H-Blog-Manager-Script/issues) or contact Henen The Programmer via [contact details](https://github.com/HenenTheProgrammer/H-Blog-Manager-Script/README.md).
 
 Thank you for using H-Blog-Manager-Script!
