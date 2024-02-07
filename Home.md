@@ -20,14 +20,14 @@ H-Blog-Manager-Script is a powerful and flexible blog management script designed
    - [Custom Templates](https://github.com/HenenTheProgrammer/)
 
 4. [Developers](#developers)
-   - [Template Creation Guidelines](https://github.com/HenenTheProgrammer/H-Blog-Manager-Script/README.md)
+   - [Template Creation Guidelines](https://github.com/HenenTheProgrammer/H-Blog-Manager-Script/wiki/Template-Creation-Guidelines)
    - [Additional Templates](https://github.com/HenenTheProgrammer/)
 
 5. [Sitemaps and RSS Feed](#sitemaps-and-rss-feed)
 
-6. [License](#license)
+6. [License](https://github.com/HenenTheProgrammer/H-Blog-Manager-Script/blob/main/LICENSE)
 
-7. [Contact](#contact)
+7. [Contact](https://github.com/HenenTheProgrammer/)
 
 ## 1. Getting Started
 
@@ -76,7 +76,7 @@ Upon initial login, change the default password for security reasons.
 
 ### Custom Templates
 
-Developers can build custom website and email templates. Learn more about customizing templates [here](link-to-custom-templates-guide).
+Developers can build custom website and email templates. Learn more about customizing templates [here](https://github.com/HenenTheProgrammer/H-Blog-Manager-Script/wiki/Template-Creation-Guidelines).
 
 ## 4. Developers
 
