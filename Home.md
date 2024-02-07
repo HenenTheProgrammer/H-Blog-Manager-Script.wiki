@@ -37,7 +37,7 @@ H-Blog-Manager-Script requires PHP 7 and above. Additionally, it utilizes a MySQ
 
 ### Installation
 
-To install the application, follow the steps outlined in the [Installation Guide](https://github.com/HenenTheProgrammer/H-Blog-Manager-Script/README.md).
+To install the application, follow the steps outlined in the [Installation Guide](https://github.com/HenenTheProgrammer/H-Blog-Manager-Script/wiki/Installation).
 
 ## 2. Configuration
 
