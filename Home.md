@@ -6,28 +6,28 @@ H-Blog-Manager-Script is a powerful and flexible blog management script designed
 
 ## Table of Contents
 
-1. [Getting Started](https://github.com/HenenTheProgrammer/H-Blog-Manager-Script/README.md)
-   - [System Requirements](https://github.com/HenenTheProgrammer/H-Blog-Manager-Script/README.md)
-   - [Installation](https://github.com/HenenTheProgrammer/H-Blog-Manager-Script/README.md)
+1. [Getting Started](#getting-started)
+   - [System Requirements](#system-requirements)
+   - [Installation](#installation)
 
 2. [Configuration](#configuration)
-   - [Database Configuration](https://github.com/HenenTheProgrammer/H-Blog-Manager-Script/README.md)
-   - [Encryption Key](https://github.com/HenenTheProgrammer/H-Blog-Manager-Script/README.md)
-   - [No-Reply Email Address](https://github.com/HenenTheProgrammer/H-Blog-Manager-Script/README.md)
+   - [Database Configuration](#database-configuration)
+   - [Encryption Key](#encryption-key)
+   - [No-Reply Email Address](#no-reply-email-address)
 
-3. [Admin Management](https://github.com/HenenTheProgrammer/H-Blog-Manager-Script/README.md)
-   - [Default Admin Login](https://github.com/HenenTheProgrammer/H-Blog-Manager-Script/README.md)
-   - [Custom Templates](https://github.com/HenenTheProgrammer/)
+3. [Admin Management](#admin-management)
+   - [Default Admin Login](#default-admin-login)
+   - [Custom Templates](#custom-templates)
 
 4. [Developers](#developers)
-   - [Template Creation Guidelines](https://github.com/HenenTheProgrammer/H-Blog-Manager-Script/wiki/Template-Creation-Guidelines)
-   - [Additional Templates](https://github.com/HenenTheProgrammer/)
+   - [Template Creation Guidelines](#template-creation-guidelines)
+   - [Additional Templates](#additional-templates)
 
 5. [Sitemaps and RSS Feed](#sitemaps-and-rss-feed)
 
-6. [License](https://github.com/HenenTheProgrammer/H-Blog-Manager-Script/blob/main/LICENSE)
+6. [License](#license)
 
-7. [Contact](https://github.com/HenenTheProgrammer/)
+7. [Contact](#contact)
 
 ## 1. Getting Started
 
@@ -47,6 +47,7 @@ In the `index.php` file, set up the database connection:
 
 ```php
 $database = new Database\Connection('database_host', 'database_user', 'database_password', 'database_name');
+
 ```
 
 ### Encryption Key
@@ -86,7 +87,7 @@ When creating templates for the application, developers should follow the [Templ
 
 ### Additional Templates
 
-Explore additional templates on [HenenTheProgrammer Templates](https://github.com/HenenTheProgrammer).
+Explore additional templates on [HenenTheProgrammer HBMS Templates](https://github.com/HenenTheProgrammer/H-Blog-Manager-Script/wiki/Custom-Templates).
 
 ## 5. Sitemaps and RSS Feed
 
