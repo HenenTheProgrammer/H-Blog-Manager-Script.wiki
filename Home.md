@@ -33,7 +33,7 @@ H-Blog-Manager-Script is a powerful and flexible blog management script designed
 
 ### System Requirements
 
-H-Blog-Manager-Script requires PHP 7 and above. Additionally, it utilizes a MySQL database (compatible version required).
+H-Blog-Manager-Script requires PHP 8 and above. Additionally, it utilizes a MySQL database (compatible version required).
 
 ### Installation
 
