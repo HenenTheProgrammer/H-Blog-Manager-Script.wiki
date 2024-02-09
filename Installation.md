@@ -6,7 +6,7 @@ Welcome to the installation guide for H-Blog-Manager-Script. Follow the steps be
 
 Before you begin, ensure that your server meets the following requirements:
 
-- PHP 7 and above.
+- PHP 8 and above.
 - MySQL Database (compatible version required).
 
 ## Clone the Repository
