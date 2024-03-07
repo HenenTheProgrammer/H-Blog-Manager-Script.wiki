@@ -58,7 +58,7 @@ Creating custom templates for H-Blog-Manager-Script allows developers to define 
 
 ## Additional Resources
 
-Explore additional templates on [HenenTheProgrammer Templates](https://github.com/HenenTheProgrammer).
+Explore additional templates on [HenenTheProgrammer Templates](https://github.com/HenenTheProgrammer/H-Blog-Manager-Script/wiki/Custom-Templates).
 
 ## Contact for Assistance
 
